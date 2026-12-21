@@ -1,0 +1,10 @@
+{
+  "additionalFiles": "",
+  "builtInLibrariesFolders": "/home/bas_ic/.arduino15/libraries",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "m5stack:esp32:m5stack_tab5:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=360,FlashFreq=80,FlashMode=qio,FlashSize=16M,PartitionScheme=default,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3",
+  "hardwareFolders": "/home/bas_ic/.arduino15/packages/m5stack/hardware/esp32/3.3.10,/home/bas_ic/.arduino15/packages/m5stack/hardware/esp32/3.3.10",
+  "otherLibrariesFolders": "/home/bas_ic/Arduino/libraries",
+  "sketchLocation": "/home/bas_ic/Arduino/QR_CODER"
+}
